@@ -1,0 +1,8 @@
+# Forçar texto para usar LF no repositório e CRLF no Windows
+* text=auto
+
+# Garantir que scripts e metas usem quebras de linha consistentes
+*.cs text eol=crlf
+*.meta text eol=crlf
+*.unity text eol=lf
+*.asset text eol=lf
