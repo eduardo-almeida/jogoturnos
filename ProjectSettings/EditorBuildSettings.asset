@@ -17,4 +17,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/GameScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Telas/Mapa.unity
+    guid: 03e62a5f14b248399b5f52083ff6b41d
   m_configObjects: {}
