@@ -5154,8 +5154,7 @@ ModelImporter:
     hasTranslationDoF: 0
     hasExtraRoot: 1
     skeletonHasParents: 1
-  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 038320a534bd8b444b43734860d1a211,
-    type: 3}
+  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 038320a534bd8b444b43734860d1a211, type: 3}
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 3
   humanoidOversampling: 1
@@ -5166,10 +5165,3 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 143468
-  packageName: POLYGON - Modular Fantasy Hero Characters Pack - Art by Synty
-  packageVersion: 1.4.0
-  assetPath: Assets/Synty/PolygonFantasyHeroCharacters/Scenes/DemoFiles/CharacterPose.fbx
-  uploadId: 923598
