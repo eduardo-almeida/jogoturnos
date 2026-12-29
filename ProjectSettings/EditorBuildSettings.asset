@@ -6,6 +6,15 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Telas/Tela_Inicial.unity
+    guid: c7d5a2e81b3944f8d9ce1036af2e175d
+  - enabled: 1
+    path: Assets/Telas/Selecao_Personagem.unity
+    guid: 8b5d2c7a4e6f4a8db1345e9b6c0a72d1
+  - enabled: 1
+    path: Assets/Telas/Inicio.unity
+    guid: b85072cf49cffc949bfe9f6e7a654950
+  - enabled: 1
     path: Assets/Scenes/GameScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects: {}

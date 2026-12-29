@@ -83,6 +83,12 @@ namespace PsychoticLab
 		// cam rotation y
 		float y = -30;
 
+		private void Awake()
+		{
+		    repeatOnPlay = false;
+		    CancelInvoke();
+		}
+
         // randomize character creating button
         void OnGUI()
         {
@@ -103,6 +109,9 @@ namespace PsychoticLab
 
         private void Start()
         {
+            repeatOnPlay = false;
+            CancelInvoke();
+
             // rebuild all lists
             BuildLists();
 
@@ -145,9 +154,9 @@ namespace PsychoticLab
                 cam.SetParent(camHolder);
             }
 
-            // if repeat on play is checked in the inspector, repeat the randomize method based on the shuffle speed, also defined in the inspector
-            if (repeatOnPlay)
-                InvokeRepeating("Randomize", shuffleSpeed, shuffleSpeed);
+            // This demo randomizer is controlled only by explicit UI actions.
+            repeatOnPlay = false;
+            CancelInvoke();
         }
 
         private void Update()
