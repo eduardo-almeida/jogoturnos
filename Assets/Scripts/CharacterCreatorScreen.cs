@@ -7,8 +7,7 @@ using PsychoticLab;
 public class CharacterCreatorScreen : MonoBehaviour
 {
     private const string SaveKeyPrefix = "CharacterCreator.";
-    private const string DestinationSceneName = "Inicio";
-    private const string ExistingCharacterName = "Chr_FantasyHero_Preset_2";
+    private const string DestinationSceneName = "Mapa";
     private static GameObject pendingCharacter;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
@@ -109,7 +108,7 @@ public class CharacterCreatorScreen : MonoBehaviour
 
         Button create = CreateButton(canvas.transform, "CRIAR PERSONAGEM", new Vector2(0.5f, 0.055f),
             new Vector2(250f, 62f), new Color(0.38f, 0.31f, 0.12f, 1f));
-        create.onClick.AddListener(SaveAndReturnToMenu);
+        create.onClick.AddListener(SaveAndEnterWorld);
     }
 
     private void CreateLeftPanel(Transform parent)
@@ -345,7 +344,7 @@ public class CharacterCreatorScreen : MonoBehaviour
         factionIndex = Mathf.Clamp(PlayerPrefs.GetInt(SaveKeyPrefix + "Faction", factionIndex), 0, factionColors.Length - 1);
     }
 
-    private void SaveAndReturnToMenu()
+    private void SaveAndEnterWorld()
     {
         if (randomizer == null)
         {
@@ -380,27 +379,23 @@ public class CharacterCreatorScreen : MonoBehaviour
 
         if (pendingCharacter == null)
         {
-            Debug.LogError("O personagem personalizado foi perdido antes de carregar a cena Inicio.");
+            Debug.LogError("O personagem personalizado foi perdido antes de carregar a cena Mapa.");
             return;
         }
 
-        GameObject existingCharacter = GameObject.Find(ExistingCharacterName);
-        if (existingCharacter == null)
+        WorldMapController worldMap = FindFirstObjectByType<WorldMapController>();
+        if (worldMap == null)
         {
-            Debug.LogError("Não foi encontrado o personagem '" + ExistingCharacterName + "' na cena Inicio.");
-            pendingCharacter = null;
+            Debug.LogError("A cena Mapa não contém um WorldMapController para receber o personagem.");
             return;
         }
 
-        Transform targetTransform = existingCharacter.transform;
-        Vector3 position = targetTransform.position;
-        Quaternion rotation = targetTransform.rotation;
-        Vector3 scale = targetTransform.localScale;
+        if (!worldMap.PlaceCreatedCharacter(pendingCharacter))
+        {
+            Debug.LogError("O mapa não conseguiu receber o personagem personalizado.");
+            return;
+        }
 
-        SceneManager.MoveGameObjectToScene(pendingCharacter, scene);
-        pendingCharacter.transform.SetPositionAndRotation(position, rotation);
-        pendingCharacter.transform.localScale = scale;
-        Destroy(existingCharacter);
         pendingCharacter = null;
     }
 

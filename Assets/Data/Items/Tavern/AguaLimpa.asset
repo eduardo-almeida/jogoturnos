@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b067d6f3c9fa464fb94a78daeb3c106e, type: 3}
+  m_Name: "Água limpa"
+  m_EditorClassIdentifier: 
+  itemName: "Água limpa"
+  description: "Água potável armazenada em um recipiente de viagem."
+  icon: {fileID: 0}
+  weight: 1
+  volume: 1
+  basePrice: 2
+  category: 1
+  maxStackSize: 10
+  caravanSupplyType: 2
+  caravanSupplyAmount: 1

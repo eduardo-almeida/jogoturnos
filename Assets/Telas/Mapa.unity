@@ -165,6 +165,9 @@ MonoBehaviour:
   worldWidth: 120
   worldDepth: 90
   terrainResolution: 140
+  playerCharacterScale: 0.85
+  partyMoveSpeed: 7
+  playerMovementController: {fileID: 9100000, guid: 6b0ba605306e9e14dbb9d4359eb8da31, type: 2}
   seed: 0
   vertexColorShader: {fileID: 4800000, guid: d73ab2b8a5fb4dcd937e404518c213f7, type: 3}
 --- !u!1660057539 &9223372036854775807

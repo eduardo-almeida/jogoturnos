@@ -119,7 +119,7 @@ Material:
     - _Color_Metal_Dark: {r: 0.16603586, g: 0.21904719, b: 0.2720588, a: 0}
     - _Color_Metal_Primary: {r: 0.69803923, g: 0.6509804, b: 0.61960787, a: 0}
     - _Color_Metal_Secondary: {r: 0.4784314, g: 0.5176471, b: 0.54509807, a: 0}
-    - _Color_Primary: {r: 0.65, g: 0.12, b: 0.12, a: 1}
+    - _Color_Primary: {r: 0.16, g: 0.28, b: 0.58, a: 1}
     - _Color_Scar: {r: 0.42352945, g: 0.31764707, b: 0.28235295, a: 0}
     - _Color_Secondary: {r: 0.16470589, g: 0.16470589, b: 0.16470589, a: 0}
     - _Color_Skin: {r: 1, g: 0.8, b: 0.68, a: 1}

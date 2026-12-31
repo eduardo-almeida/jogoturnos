@@ -206,8 +206,6 @@ public sealed class HexMapController : MonoBehaviour
         }
         if (Time.unscaledTime < statusMessageUntil || cells.Count == 0)
             GUILayout.Label(statusMessage);
-        else
-            GUILayout.Label("WASD mover câmera · Q/E girar · roda do mouse zoom");
         GUILayout.EndArea();
     }
 

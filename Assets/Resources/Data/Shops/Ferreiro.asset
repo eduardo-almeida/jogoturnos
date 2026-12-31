@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2aaff021c1594237b4da01e674f9e178, type: 3}
+  m_Name: "Ferreiro"
+  m_EditorClassIdentifier: 
+  shopName: "Ferreiro"
+  description: "Armaduras e proteções de metal."
+  items:
+  - {fileID: 11400000, guid: ec20e3d021ac468a90963353b22abe8c, type: 2}
+  - {fileID: 11400000, guid: f7b1ea4fa6854d2bb6a41146b4c8b2c9, type: 2}
+  - {fileID: 11400000, guid: 344f88ec928946a4a64c3705ef983b03, type: 2}
+  - {fileID: 11400000, guid: 5f3dd62604404520924a5b270bf0d3a5, type: 2}
+  - {fileID: 11400000, guid: 89ea2b2c73fe4f519a6cbe92cff6b32a, type: 2}
